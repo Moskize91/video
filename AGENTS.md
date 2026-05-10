@@ -1,0 +1,1 @@
+- 涉及执行 Python 代码、安装依赖、调整环境时，必须先阅读： [docs/python-env.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/python-env.md)
