@@ -2,3 +2,5 @@
 - 工具约定：搜索、读文件、使用 git、基础命令行处理这类稳定的基础能力，不受 `oo` 限制，优先使用最直接稳定的方式；只有超出基础能力的外部能力，例如托管转录、文生图、外部账号连接、远程工作流，才加上“优先使用 `oo`”的约束。
 - 涉及执行 Python 代码、安装依赖、调整环境时，必须先阅读： [docs/python-env.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/python-env.md)
 - 涉及横屏包装中的配图、史料图、名画、地图或其他视觉素材时，必须先阅读： [docs/asset-strategy.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/asset-strategy.md)
+- 涉及视频制作流程时，必须先阅读： [docs/video-production.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/video-production.md)
+- 若目标是横屏版本，还必须补充阅读： [docs/horizontal-video.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/horizontal-video.md)
