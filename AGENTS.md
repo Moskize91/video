@@ -1,1 +1,4 @@
+- 最关键的目录约定：当前 repo 只存放可复用的流程、工具、`AGENTS.md` 和通用文档；工程目录（例如 `/Users/taozeyu/Movies/my-video/flow`）才存放当前视频项目的一次性文件，如 `plans`、素材、资源、中间态和产出物。
+- 工具约定：搜索、读文件、使用 git、基础命令行处理这类稳定的基础能力，不受 `oo` 限制，优先使用最直接稳定的方式；只有超出基础能力的外部能力，例如托管转录、文生图、外部账号连接、远程工作流，才加上“优先使用 `oo`”的约束。
 - 涉及执行 Python 代码、安装依赖、调整环境时，必须先阅读： [docs/python-env.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/python-env.md)
+- 涉及横屏包装中的配图、史料图、名画、地图或其他视觉素材时，必须先阅读： [docs/asset-strategy.md](/Users/taozeyu/codes/github.com/moskize91/video/docs/asset-strategy.md)
